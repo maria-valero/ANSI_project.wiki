@@ -14,4 +14,5 @@ Once the installation has successfully completed, the next thing to do is to set
 `git config --global user.email "email_id"`
 
 The following image shows an example. Use your own username and email (registered on github.com)
-![](https://www.dropbox.com/s/1i65sqgmvbvzsnl/Untitled.jpg?dl=0)
+
+![](http://sensorweb.engr.uga.edu/wp-content/uploads/2016/10/user-300x55.jpg)
