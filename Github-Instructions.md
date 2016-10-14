@@ -17,18 +17,24 @@ The following image shows an example. Use your own username and email (registere
 
 ![](http://sensorweb.engr.uga.edu/wp-content/uploads/2016/10/user-300x55.jpg)
 
-## 3 Creating a local repository
+## 3 Contributing with this repository
 
-Create a folder in your system. This will serve as a local repository which will later be pushed onto the GitHub website. Use the following command:
+* Login into http://github.com with your credentials
+* Go to the repository: http://github.com/maria-valero/ANSI_project
+* Click the “Fork” button at the top right.
+* You’ll now have your own copy of that repository in your github account.
+* Open a terminal/shell.
+* Type
 
-`git init ANSI_project`
+`git clone git@github.com:username/ANSI_project`
 
-If the repository is created successfully, then you will get the following line:
+where username is YOUR github username. If you have problems to clone the repository (Permission denied PUBLIC KEY), probably you don't have created a public key for github. For solving this problem, you can follow instructions here: https://gist.github.com/adamjohnson/5682757
 
-Initialized empty Git repository in /home/maria/ANSI_project/.git/
-
-This line may vary depending on your system.
-
-So here, ANSI_project is the folder that is created and "init" makes the folder a GitHub repository. Change the directory to this newly created folder:
+* You’ll now have a local copy of your version of that repository.
+* Change into that project directory (ANSI_project):
 
 `cd ANSI_project`
+
+* Add a connection to the original owner’s repository.
+
+`git remote add maria-valero git://github.com/maria-valero/ANSI_project`
