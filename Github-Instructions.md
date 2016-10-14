@@ -38,3 +38,28 @@ where username is YOUR github username. If you have problems to clone the reposi
 * Add a connection to the original owner’s repository.
 
 `git remote add maria-valero git://github.com/maria-valero/ANSI_project`
+
+* Note the distinction between git@github.com: in the first case and git://github.com/ in the second case. I’m not sure why these need to be the way they are, but that’s what works for me.
+* Also note the first maria-valero does not need to be the same as the username of maria-valero. You could very well choose:
+
+`git remote add repo_nickname git://github.com/maria-valero/ANSI_project`
+
+* To check this remote add set up:
+
+`git remote -v`
+
+* Make changes to files.
+* `git add` and `git commit` those changes
+* `git push` them back to github. These will go to your version of the repository.
+* Note: if you get an error like:
+
+`error: src refspec master does not match any.`
+
+`error: failed to push some refs to 'git@github.com:maria-valero/ANSI_project'`
+
+Then try `git push origin HEAD:gh-pages` (see [stackoverflow](http://stackoverflow.com/questions/4181861/src-refspec-master-does-not-match-any-when-pushing-commits-in-git).). Typing `git show-ref` can show what reference to put after HEAD.
+
+* Go to your version of the repository on github
+* Click the “Pull Request” button at the top.
+* Note that your maria-valero’s repository will be on the left and your repository will be on the right.
+* Click the green button “Create pull request”. Give a succinct and informative title, in the comment field give a short explanation of the changes and click the green button “Create pull request” again.
