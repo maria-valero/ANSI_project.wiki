@@ -16,3 +16,19 @@ Once the installation has successfully completed, the next thing to do is to set
 The following image shows an example. Use your own username and email (registered on github.com)
 
 ![](http://sensorweb.engr.uga.edu/wp-content/uploads/2016/10/user-300x55.jpg)
+
+## 3 Creating a local repository
+
+Create a folder in your system. This will serve as a local repository which will later be pushed onto the GitHub website. Use the following command:
+
+`git init ANSI_project`
+
+If the repository is created successfully, then you will get the following line:
+
+Initialized empty Git repository in /home/maria/ANSI_project/.git/
+
+This line may vary depending on your system.
+
+So here, ANSI_project is the folder that is created and "init" makes the folder a GitHub repository. Change the directory to this newly created folder:
+
+`cd ANSI_project`
