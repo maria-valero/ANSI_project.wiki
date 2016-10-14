@@ -12,3 +12,6 @@ Once the installation has successfully completed, the next thing to do is to set
 `git config --global user.name "user_name"`
 
 `git config --global user.email "email_id"`
+
+The following image shows an example. Use your own username and email (registered on github.com)
+
