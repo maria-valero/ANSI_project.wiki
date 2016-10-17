@@ -4,7 +4,7 @@
 
 [UGA updates] (UGA-updates)
 
-[GT updates]
+[GT updates] (GT-updates)
 
-[Utah updates]
+[Utah updates] (Utah-updates)
 
